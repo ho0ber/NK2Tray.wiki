@@ -1,3 +1,4 @@
 Welcome to the NK2Tray wiki!
 
-There's not much here yet.
+Check out:
+* [Device Support Matrix](https://github.com/ho0ber/NK2Tray/wiki/Device-Support-Matrix)
