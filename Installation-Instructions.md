@@ -12,7 +12,7 @@ To get the XTM out of MC Mode, you simply unplug the cable and repeat the above 
 ## KORG nanoKONTROL2
 1. Download and install the drivers from [KORG](https://www.korg.com/us/support/download/product/0/159/), found at the bottom of the page.
 2. If you want the lights to work, you also have to download and install KORG KONTROL Editor, found just above the drivers section, where it says **Software**.
-3. In KORG KONTROL Editor, clcik **Common* found right under **CONTROL** and then under **LED Mode** set it to **External** instead of Internal. 
+3. In KORG KONTROL Editor, click **Common* found right under **CONTROL** and then under **LED Mode** set it to **External** instead of Internal. 
 4. At the top of the screen, click **Communication** and then select **Write Scene Data**.
 
 You can now launch NK2Tray and start using it.
