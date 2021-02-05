@@ -21,4 +21,5 @@ or it is also shown in this [youtube video](https://www.youtube.com/watch?v=zCva
 
 ## Behringer X Touch mini is not working
 set the XTM in MC mode by unplugging it and holding the mc button while replugging it.
+The MC mode is indicated by the light above the MC Mode
 
